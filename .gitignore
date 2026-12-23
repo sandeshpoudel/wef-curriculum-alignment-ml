@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Word temp lock files
+~$*.docx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEF-2023 Curriculum Alignment ML Prototype</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .score-0 { background: #f1f5f9; color: #64748b; }
+    .score-1 { background: #fef3c7; color: #92400e; font-weight: 600; }
+    .score-2 { background: #dbeafe; color: #1e40af; font-weight: 700; }
+    .score-3 { background: #dcfce7; color: #166534; font-weight: 700; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+  <!-- Header -->
+  <header class="bg-indigo-950 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight">WEF-2023 IT Curriculum Alignment — ML &amp; Human-in-the-Loop Prototype</h1>
+        <p class="text-indigo-200 text-xs mt-0.5">Sandesh Poudel · Nepal Open University (M.Sc. in E-Governance) · PDF → JSON → ML Model → Verified Matrix</p>
+      </div>
+      <div class="flex gap-2">
+        <a href="/api/export-tu-csv" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-3 py-2 rounded-lg transition">Export TU Matrix (CSV)</a>
+      </div>
+    </div>
+    <!-- Tabs -->
+    <div class="max-w-7xl mx-auto px-6 flex gap-1 border-t border-indigo-900">
+      <button onclick="switchTab('overview')" id="tab-overview" class="tab-btn px-4 py-2.5 text-sm font-medium border-b-2 border-white text-white">1. Pipeline &amp; ML Metrics</button>
+      <button onclick="switchTab('matrix')" id="tab-matrix" class="tab-btn px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-indigo-200 hover:text-white">2. TU Matrix (BCA / BIT / CSIT)</button>
+      <button onclick="switchTab('json')" id="tab-json" class="tab-btn px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-indigo-200 hover:text-white">3. Parsed JSON Corpus</button>
+      <button onclick="switchTab('upload')" id="tab-upload" class="tab-btn px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-indigo-200 hover:text-white">4. Other University Syllabus</button>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-6">
+    <!-- TAB 1: OVERVIEW -->
+    <section id="panel-overview" class="space-y-6">
+      <!-- Workflow Banner -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-700 mb-3">End-to-End Automated + Human-Verified Workflow</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900">Step 1: PDF Ingestion</div>
+            <p class="text-slate-600 text-xs mt-1">Official TU syllabus PDFs (BIT, BSc CSIT, BCA) parsed via PyMuPDF into structured course sections.</p>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900">Step 2: Structured JSON</div>
+            <p class="text-slate-600 text-xs mt-1">109 core courses normalized into JSON with objectives, topics, practicals, and assessment signals.</p>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900">Step 3: ML Classification</div>
+            <p class="text-slate-600 text-xs mt-1">Hybrid TF-IDF (1–2 n-grams) + Rubric Indicator classifiers predict S1–S10 scores (0–3) with confidence.</p>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900">Step 4: Human Verification</div>
+            <p class="text-slate-600 text-xs mt-1">Researcher audits low-confidence predictions to produce the final Appendix G, H, I matrices &amp; χ² stats.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <div class="text-xs text-slate-500">5-Fold CV Accuracy</div>
+          <div id="kpi-acc" class="text-2xl font-bold text-indigo-700 mt-1">--</div>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <div class="text-xs text-slate-500">5-Fold CV Weighted F1</div>
+          <div id="kpi-f1" class="text-2xl font-bold text-emerald-700 mt-1">--</div>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <div class="text-xs text-slate-500">Total Course-Skill Cells</div>
+          <div id="kpi-cells" class="text-2xl font-bold text-slate-800 mt-1">1,090</div>
+        </div>
+        <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+          <div class="text-xs text-slate-500">Chi-Square (BCA / BIT / CSIT)</div>
+          <div id="kpi-chi" class="text-lg font-bold text-slate-800 mt-1">--</div>
+        </div>
+      </div>
+
+      <!-- Charts + Per-Skill Table -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-bold text-slate-800 mb-3">Score Distribution Across TU Programs (Table 9)</h3>
+          <canvas id="tuDistChart" height="220"></canvas>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 overflow-x-auto">
+          <h3 class="font-bold text-slate-800 mb-3">Per-Skill ML Model Performance (5-Fold CV)</h3>
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-100 text-slate-600 uppercase">
+              <tr><th class="p-2">Code</th><th class="p-2">WEF Skill</th><th class="p-2">Accuracy</th><th class="p-2">Weighted F1</th></tr>
+            </thead>
+            <tbody id="skill-metrics-body" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: TU MATRIX -->
+    <section id="panel-matrix" class="hidden space-y-4">
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="filter-program" onchange="loadMatrix()" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm">
+            <option value="ALL">All Programs (109 courses)</option>
+            <option value="BCA">BCA (37 courses)</option>
+            <option value="BIT">BIT (36 courses)</option>
+            <option value="B.Sc. CSIT">B.Sc. CSIT (36 courses)</option>
+          </select>
+          <input id="filter-search" oninput="loadMatrix()" type="text" placeholder="Search course (e.g. Digital Logic, Software)..." class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm w-64" />
+          <select id="score-mode" onchange="renderMatrixTable()" class="border border-indigo-300 bg-indigo-50 text-indigo-900 font-medium rounded-lg px-3 py-1.5 text-sm">
+            <option value="verified">Show: Human-Verified Final (Appendix G/H/I)</option>
+            <option value="ml">Show: Raw ML Model Predictions</option>
+          </select>
+        </div>
+        <div class="text-xs text-slate-500 flex gap-2 items-center">
+          <span class="px-2 py-0.5 rounded score-0">0 Absent</span>
+          <span class="px-2 py-0.5 rounded score-1">1 Implicit</span>
+          <span class="px-2 py-0.5 rounded score-2">2 Explicit</span>
+          <span class="px-2 py-0.5 rounded score-3">3 Explicit+Assessed</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-x-auto">
+        <table class="w-full text-xs text-left">
+          <thead class="bg-slate-100 text-slate-700 uppercase">
+            <tr>
+              <th class="p-2.5">Program</th>
+              <th class="p-2.5">Sem</th>
+              <th class="p-2.5">Course</th>
+              <th class="p-2 text-center" title="Analytical thinking">S1</th>
+              <th class="p-2 text-center" title="Creative thinking">S2</th>
+              <th class="p-2 text-center" title="Resilience & agility">S3</th>
+              <th class="p-2 text-center" title="Motivation & self-awareness">S4</th>
+              <th class="p-2 text-center" title="Curiosity & lifelong learning">S5</th>
+              <th class="p-2 text-center" title="Technological literacy">S6</th>
+              <th class="p-2 text-center" title="Dependability & detail">S7</th>
+              <th class="p-2 text-center" title="Empathy & listening">S8</th>
+              <th class="p-2 text-center" title="Leadership & social influence">S9</th>
+              <th class="p-2 text-center" title="Quality control">S10</th>
+              <th class="p-2.5">Extracted Evidence / Note</th>
+            </tr>
+          </thead>
+          <tbody id="matrix-body" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: JSON CORPUS -->
+    <section id="panel-json" class="hidden space-y-4">
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 flex items-center justify-between">
+        <div>
+          <h2 class="font-bold text-slate-800">Structured JSON Corpus (Extracted from Syllabus PDFs)</h2>
+          <p class="text-xs text-slate-500">This is the intermediate JSON representation fed into the ML training and prediction pipeline.</p>
+        </div>
+        <select id="json-program" onchange="loadJsonCorpus()" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm">
+          <option value="ALL">All Programs</option>
+          <option value="BCA">BCA</option>
+          <option value="BIT">BIT</option>
+          <option value="B.Sc. CSIT">B.Sc. CSIT</option>
+        </select>
+      </div>
+      <div id="json-viewer" class="bg-slate-900 text-emerald-300 rounded-xl p-4 text-xs font-mono overflow-auto max-h-[600px]">Loading...</div>
+    </section>
+
+    <!-- TAB 4: UPLOAD NEW UNIVERSITY SYLLABUS -->
+    <section id="panel-upload" class="hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- PDF Upload Card -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-4">
+          <h2 class="font-bold text-slate-800">Option A: Upload Any University Syllabus PDF</h2>
+          <p class="text-xs text-slate-500">Upload a text-based syllabus PDF from Kathmandu University, Pokhara University, Purbanchal University, or any international university to automatically parse courses into JSON and generate its WEF-2023 Alignment Matrix.</p>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-medium text-slate-600 mb-1">University Name</label>
+              <input id="up-uni" type="text" value="Kathmandu University" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-600 mb-1">Program Name</label>
+              <input id="up-prog" type="text" value="B.Sc. Computer Science" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">Syllabus PDF File</label>
+            <input id="up-file" type="file" accept=".pdf" class="w-full text-sm border border-slate-300 rounded-lg p-2 bg-slate-50" />
+          </div>
+          <button onclick="uploadPdf()" class="bg-indigo-700 hover:bg-indigo-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Parse PDF → JSON &amp; Generate Matrix</button>
+        </div>
+
+        <!-- Quick Text / Sample Demo Card -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-bold text-slate-800">Option B: Paste Syllabus Text (or Test Sample)</h2>
+            <button onclick="loadSampleExternal()" class="text-xs bg-slate-100 hover:bg-slate-200 text-indigo-700 font-semibold px-2.5 py-1 rounded">Load Sample KU Courses</button>
+          </div>
+          <textarea id="ext-text" rows="6" placeholder="Separate multiple courses with --- on its own line..." class="w-full border border-slate-300 rounded-lg p-2.5 text-xs font-mono"></textarea>
+          <button onclick="predictText()" class="bg-emerald-700 hover:bg-emerald-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Run ML Model on Text</button>
+        </div>
+      </div>
+
+      <!-- Uploaded Results Area -->
+      <div id="upload-results" class="hidden bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 id="up-res-title" class="font-bold text-slate-800">Generated Alignment Matrix</h3>
+            <p id="up-res-sub" class="text-xs text-slate-500">Click any score cell (0–3) to manually verify/adjust (Human-in-the-Loop).</p>
+          </div>
+          <button onclick="exportUploadedCsv()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg">Download Generated Matrix (CSV)</button>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-100 text-slate-700 uppercase">
+              <tr>
+                <th class="p-2">Course</th>
+                <th class="p-2 text-center">S1</th><th class="p-2 text-center">S2</th><th class="p-2 text-center">S3</th>
+                <th class="p-2 text-center">S4</th><th class="p-2 text-center">S5</th><th class="p-2 text-center">S6</th>
+                <th class="p-2 text-center">S7</th><th class="p-2 text-center">S8</th><th class="p-2 text-center">S9</th>
+                <th class="p-2 text-center">S10</th>
+                <th class="p-2">ML Evidence Keywords</th>
+              </tr>
+            </thead>
+            <tbody id="up-matrix-body" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let tuRows = [];
+    let uploadedMatrix = [];
+
+    function switchTab(name) {
+      ['overview', 'matrix', 'json', 'upload'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== name);
+        const btn = document.getElementById('tab-' + t);
+        btn.classList.toggle('border-white', t === name);
+        btn.classList.toggle('text-white', t === name);
+        btn.classList.toggle('border-transparent', t !== name);
+        btn.classList.toggle('text-indigo-200', t !== name);
+      });
+      if (name === 'matrix' && tuRows.length === 0) loadMatrix();
+      if (name === 'json') loadJsonCorpus();
+    }
+
+    async function initOverview() {
+      const res = await fetch('/api/overview');
+      const data = await res.json();
+      const m = data.model_metrics;
+      document.getElementById('kpi-acc').textContent = (m.overall_cv_accuracy * 100).toFixed(2) + '%';
+      document.getElementById('kpi-f1').textContent = (m.overall_cv_weighted_f1 * 100).toFixed(2) + '%';
+      const chi = data.tu_stats.chi_square;
+      document.getElementById('kpi-chi').textContent = `χ²=${chi.chi2}, p=${chi.p_value}`;
+
+      const tbody = document.getElementById('skill-metrics-body');
+      tbody.innerHTML = Object.entries(m.per_skill).map(([code, info]) => `
+        <tr>
+          <td class="p-2 font-bold text-indigo-700">${code}</td>
+          <td class="p-2">${info.skill_name}</td>
+          <td class="p-2 font-semibold">${(info.cv_accuracy * 100).toFixed(1)}%</td>
+          <td class="p-2 font-semibold">${(info.cv_weighted_f1 * 100).toFixed(1)}%</td>
+        </tr>
+      `).join('');
+
+      const progs = data.tu_stats.programs;
+      const labels = ['Score 0 (Absent)', 'Score 1 (Implicit)', 'Score 2 (Explicit)', 'Score 3 (Assessed)'];
+      const colors = ['#4f46e5', '#0ea5e9', '#10b981'];
+      new Chart(document.getElementById('tuDistChart'), {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: Object.entries(progs).map(([pName, pInfo], idx) => ({
+            label: pName,
+            data: [pInfo.distribution['0'], pInfo.distribution['1'], pInfo.distribution['2'], pInfo.distribution['3']],
+            backgroundColor: colors[idx % colors.length],
+            borderRadius: 4
+          }))
+        },
+        options: { responsive: true, plugins: { legend: { position: 'top' } } }
+      });
+    }
+
+    async function loadMatrix() {
+      const prog = document.getElementById('filter-program').value;
+      const search = document.getElementById('filter-search').value;
+      const res = await fetch(`/api/tu-matrix?program=${encodeURIComponent(prog)}&search=${encodeURIComponent(search)}`);
+      const data = await res.json();
+      tuRows = data.rows;
+      renderMatrixTable();
+    }
+
+    function renderMatrixTable() {
+      const mode = document.getElementById('score-mode').value;
+      const tbody = document.getElementById('matrix-body');
+      tbody.innerHTML = tuRows.map(r => {
+        const sc = mode === 'ml' ? r.ml_predicted_scores : r.verified_scores;
+        const cells = Array.from({length: 10}, (_, i) => {
+          const sk = 'S' + (i + 1);
+          const v = sc[sk];
+          const conf = r.ml_confidences[sk];
+          return `<td class="p-2 text-center score-${v}" title="ML Conf: ${(conf*100).toFixed(0)}%">${v}</td>`;
+        }).join('');
+        const ev = Object.entries(r.evidence_keywords || {}).slice(0, 3).map(([k, v]) => `${k}: ${v.join(', ')}`).join(' | ');
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="p-2.5 font-semibold text-indigo-900">${r.program}</td>
+            <td class="p-2.5 text-slate-500">${r.semester}</td>
+            <td class="p-2.5 font-medium">${r.course_full}</td>
+            ${cells}
+            <td class="p-2.5 text-slate-500 max-w-xs truncate" title="${ev || r.note}">${ev || r.note}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    async function loadJsonCorpus() {
+      const prog = document.getElementById('json-program').value;
+      const res = await fetch(`/api/tu-json?program=${encodeURIComponent(prog)}&limit=50`);
+      const data = await res.json();
+      document.getElementById('json-viewer').textContent = JSON.stringify(data.courses, null, 2);
+    }
+
+    async function uploadPdf() {
+      const fileInput = document.getElementById('up-file');
+      if (!fileInput.files.length) return alert('Please select a PDF file first.');
+      const fd = new FormData();
+      fd.append('file', fileInput.files[0]);
+      fd.append('university', document.getElementById('up-uni').value);
+      fd.append('program', document.getElementById('up-prog').value);
+      const res = await fetch('/api/upload-pdf', { method: 'POST', body: fd });
+      const data = await res.json();
+      if (!res.ok) return alert(data.detail || 'Error parsing PDF');
+      showUploadedResults(data);
+    }
+
+    async function predictText() {
+      const txt = document.getElementById('ext-text').value;
+      if (!txt.trim()) return alert('Please enter syllabus text.');
+      const res = await fetch('/api/predict-text', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          university: document.getElementById('up-uni').value,
+          program: document.getElementById('up-prog').value,
+          syllabus_text: txt
+        })
+      });
+      const data = await res.json();
+      if (!res.ok) return alert(data.detail || 'Error');
+      showUploadedResults(data);
+    }
+
+    function showUploadedResults(data) {
+      uploadedMatrix = data.matrix;
+      document.getElementById('upload-results').classList.remove('hidden');
+      document.getElementById('up-res-title').textContent = `${data.university} — ${data.program} (${data.parsed_courses_count} courses)`;
+      renderUploadedTable();
+    }
+
+    function renderUploadedTable() {
+      const tbody = document.getElementById('up-matrix-body');
+      tbody.innerHTML = uploadedMatrix.map((r, rowIdx) => {
+        const cells = Array.from({length: 10}, (_, i) => {
+          const sk = 'S' + (i + 1);
+          const v = r.verified_scores[sk];
+          return `<td class="p-1 text-center">
+            <select onchange="updateCell(${rowIdx}, '${sk}', this.value)" class="score-${v} rounded px-1 py-0.5 text-xs border border-slate-200">
+              ${[0,1,2,3].map(n => `<option value="${n}" ${n===v?'selected':''}>${n}</option>`).join('')}
+            </select>
+          </td>`;
+        }).join('');
+        const ev = Object.entries(r.evidence_keywords || {}).slice(0, 4).map(([k, v]) => `${k}: ${v.join(', ')}`).join(' | ');
+        return `
+          <tr>
+            <td class="p-2 font-medium">${r.course_full}</td>
+            ${cells}
+            <td class="p-2 text-slate-500">${ev || 'No explicit WEF keywords'}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function updateCell(rowIdx, sk, val) {
+      uploadedMatrix[rowIdx].verified_scores[sk] = parseInt(val, 10);
+      renderUploadedTable();
+    }
+
+    function exportUploadedCsv() {
+      if (!uploadedMatrix.length) return;
+      const headers = ['University', 'Program', 'Course', 'S1','S2','S3','S4','S5','S6','S7','S8','S9','S10'];
+      const lines = [headers.join(',')];
+      uploadedMatrix.forEach(r => {
+        const s = r.verified_scores;
+        lines.push([
+          `"${r.university}"`, `"${r.program}"`, `"${r.course_full.replace(/"/g, '""')}"`,
+          s.S1, s.S2, s.S3, s.S4, s.S5, s.S6, s.S7, s.S8, s.S9, s.S10
+        ].join(','));
+      });
+      const blob = new Blob([lines.join('\n')], { type: 'text/csv' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'External_University_Alignment_Matrix.csv';
+      a.click();
+    }
+
+    function loadSampleExternal() {
+      document.getElementById('ext-text').value =
+`COMP101 Digital Logic
+Objectives: Understand boolean algebra, logic gates, combinational and sequential circuits, flip-flops and counters.
+---
+COMP302 Software Engineering
+Objectives: Requirements analysis, system modeling, agile Scrum iterative development, software testing, verification and validation, SQA standards, SRS documentation, team project presentation and viva.
+---
+COMP499 Industry Internship
+Objectives: Real-world workplace technical implementation, user and stakeholder communication, daily logbook reflection, supervisor evaluation, final report and viva defense.`;
+    }
+
+    initOverview();
+  </script>
+</body>
+</html>

@@ -1,0 +1,7952 @@
+[
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CACS101",
+    "course_full": "CACS101 Computer Fundamentals and Applications",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.756,
+      "S2": 0.938,
+      "S3": 0.99,
+      "S4": 0.981,
+      "S5": 0.733,
+      "S6": 0.586,
+      "S7": 0.795,
+      "S8": 0.955,
+      "S9": 0.942,
+      "S10": 0.849
+    },
+    "evidence_keywords": {
+      "S6": [
+        "software",
+        "database",
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CACO102",
+    "course_full": "CACO102 Society and Technology",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 1,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.627,
+      "S2": 0.842,
+      "S3": 0.911,
+      "S4": 0.638,
+      "S5": 0.744,
+      "S6": 0.728,
+      "S7": 0.531,
+      "S8": 0.937,
+      "S9": 0.84,
+      "S10": 0.618
+    },
+    "evidence_keywords": {
+      "S4": [
+        "professional"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S4",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 1,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "S8",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CAEN103",
+    "course_full": "CAEN103 English I",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.795,
+      "S2": 0.946,
+      "S3": 0.985,
+      "S4": 0.959,
+      "S5": 0.78,
+      "S6": 0.642,
+      "S7": 0.904,
+      "S8": 0.705,
+      "S9": 0.842,
+      "S10": 0.724
+    },
+    "evidence_keywords": {
+      "S8": [
+        "communication"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Communication and documentation-oriented course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CAMT104",
+    "course_full": "CAMT104 Mathematics I",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.704,
+      "S2": 0.868,
+      "S3": 0.958,
+      "S4": 0.84,
+      "S5": 0.836,
+      "S6": 0.757,
+      "S7": 0.724,
+      "S8": 0.79,
+      "S9": 0.841,
+      "S10": 0.738
+    },
+    "evidence_keywords": {},
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CACS105",
+    "course_full": "CACS105 Digital Logic",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.858,
+      "S2": 0.88,
+      "S3": 0.954,
+      "S4": 0.802,
+      "S5": 0.781,
+      "S6": 0.819,
+      "S7": 0.839,
+      "S8": 0.744,
+      "S9": 0.802,
+      "S10": 0.742
+    },
+    "evidence_keywords": {},
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CACS151",
+    "course_full": "CACS151 C Programming",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.812,
+      "S2": 0.91,
+      "S3": 0.975,
+      "S4": 0.915,
+      "S5": 0.864,
+      "S6": 0.6,
+      "S7": 0.84,
+      "S8": 0.879,
+      "S9": 0.888,
+      "S10": 0.733
+    },
+    "evidence_keywords": {
+      "S6": [
+        "programming"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CAAC152",
+    "course_full": "CAAC152 Financial Accounting",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.614,
+      "S2": 0.829,
+      "S3": 0.971,
+      "S4": 0.855,
+      "S5": 0.948,
+      "S6": 0.706,
+      "S7": 0.709,
+      "S8": 0.743,
+      "S9": 0.876,
+      "S10": 0.651
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CAEN153",
+    "course_full": "CAEN153 English II",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.628,
+      "S2": 0.908,
+      "S3": 0.936,
+      "S4": 0.71,
+      "S5": 0.988,
+      "S6": 0.716,
+      "S7": 0.921,
+      "S8": 0.926,
+      "S9": 0.824,
+      "S10": 0.644
+    },
+    "evidence_keywords": {
+      "S7": [
+        "report",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S8": [
+        "communication",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Communication and documentation-oriented course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CAMT154",
+    "course_full": "CAMT154 Mathematics II",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.67,
+      "S2": 0.871,
+      "S3": 0.954,
+      "S4": 0.839,
+      "S5": 0.827,
+      "S6": 0.769,
+      "S7": 0.664,
+      "S8": 0.78,
+      "S9": 0.834,
+      "S10": 0.724
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S7"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CACS155",
+    "course_full": "CACS155 Microprocessor and Computer Architecture",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.609,
+      "S2": 0.596,
+      "S3": 0.973,
+      "S4": 0.864,
+      "S5": 0.943,
+      "S6": 0.715,
+      "S7": 0.613,
+      "S8": 0.851,
+      "S9": 0.953,
+      "S10": 0.694
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture"
+      ],
+      "S2": [
+        "design"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CACS201",
+    "course_full": "CACS201 Data Structures and Algorithms",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.786,
+      "S2": 0.768,
+      "S3": 0.983,
+      "S4": 0.886,
+      "S5": 0.972,
+      "S6": 0.809,
+      "S7": 0.759,
+      "S8": 0.757,
+      "S9": 0.934,
+      "S10": 0.724
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "algorithm"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CAST202",
+    "course_full": "CAST202 Probability and Statistics",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.693,
+      "S2": 0.865,
+      "S3": 0.955,
+      "S4": 0.8,
+      "S5": 0.825,
+      "S6": 0.762,
+      "S7": 0.689,
+      "S8": 0.763,
+      "S9": 0.828,
+      "S10": 0.736
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S7"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CACS203",
+    "course_full": "CACS203 System Analysis and Design",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.696,
+      "S2": 0.537,
+      "S3": 0.992,
+      "S4": 0.953,
+      "S5": 0.975,
+      "S6": 0.742,
+      "S7": 0.642,
+      "S8": 0.698,
+      "S9": 0.989,
+      "S10": 0.697
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "design",
+        "requirements"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S6": [
+        "implementation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2",
+      "S7",
+      "S8",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S2"
+    ]
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CACS204",
+    "course_full": "CACS204 OOP in Java",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.774,
+      "S2": 0.945,
+      "S3": 0.983,
+      "S4": 0.954,
+      "S5": 0.742,
+      "S6": 0.726,
+      "S7": 0.624,
+      "S8": 0.695,
+      "S9": 0.757,
+      "S10": 0.75
+    },
+    "evidence_keywords": {
+      "S8": [
+        "interface"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S7",
+      "S8"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CACS205",
+    "course_full": "CACS205 Web Technology",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.595,
+      "S2": 0.615,
+      "S3": 0.973,
+      "S4": 0.866,
+      "S5": 0.942,
+      "S6": 0.737,
+      "S7": 0.646,
+      "S8": 0.825,
+      "S9": 0.946,
+      "S10": 0.75
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture"
+      ],
+      "S2": [
+        "design"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2",
+      "S7"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CACS251",
+    "course_full": "CACS251 Operating System",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.726,
+      "S2": 0.811,
+      "S3": 0.819,
+      "S4": 0.799,
+      "S5": 0.801,
+      "S6": 0.513,
+      "S7": 0.813,
+      "S8": 0.749,
+      "S9": 0.552,
+      "S10": 0.687
+    },
+    "evidence_keywords": {
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S9",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CACS252",
+    "course_full": "CACS252 Numerical Methods",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.722,
+      "S2": 0.847,
+      "S3": 0.955,
+      "S4": 0.833,
+      "S5": 0.83,
+      "S6": 0.757,
+      "S7": 0.726,
+      "S8": 0.789,
+      "S9": 0.822,
+      "S10": 0.761
+    },
+    "evidence_keywords": {},
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CACS253",
+    "course_full": "CACS253 Software Engineering",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "ml_confidences": {
+      "S1": 0.876,
+      "S2": 0.84,
+      "S3": 0.87,
+      "S4": 0.944,
+      "S5": 0.993,
+      "S6": 0.782,
+      "S7": 0.895,
+      "S8": 0.905,
+      "S9": 0.714,
+      "S10": 0.927
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "requirements"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S6": [
+        "software"
+      ],
+      "S9": [
+        "management",
+        "project management"
+      ],
+      "S10": [
+        "testing",
+        "quality"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CACS254",
+    "course_full": "CACS254 Scripting Language",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.745,
+      "S2": 0.887,
+      "S3": 0.971,
+      "S4": 0.911,
+      "S5": 0.841,
+      "S6": 0.617,
+      "S7": 0.829,
+      "S8": 0.864,
+      "S9": 0.851,
+      "S10": 0.661
+    },
+    "evidence_keywords": {
+      "S6": [
+        "database"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CACS255",
+    "course_full": "CACS255 Database Management System",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.704,
+      "S2": 0.828,
+      "S3": 0.919,
+      "S4": 0.919,
+      "S5": 0.965,
+      "S6": 0.554,
+      "S7": 0.928,
+      "S8": 0.739,
+      "S9": 0.782,
+      "S10": 0.771
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling"
+      ],
+      "S6": [
+        "database"
+      ],
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CAPJ256",
+    "course_full": "CAPJ256 Project I",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.788,
+      "S2": 0.925,
+      "S3": 0.925,
+      "S4": 0.95,
+      "S5": 0.911,
+      "S6": 0.914,
+      "S7": 0.885,
+      "S8": 0.844,
+      "S9": 0.566,
+      "S10": 0.917
+    },
+    "evidence_keywords": {
+      "S3": [
+        "internship",
+        "assessment:internship"
+      ],
+      "S4": [
+        "internship",
+        "assessment:internship"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S9"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CACS301",
+    "course_full": "CACS301 MIS and E-Business",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.738,
+      "S2": 0.843,
+      "S3": 0.829,
+      "S4": 0.79,
+      "S5": 0.802,
+      "S6": 0.714,
+      "S7": 0.783,
+      "S8": 0.81,
+      "S9": 0.845,
+      "S10": 0.662
+    },
+    "evidence_keywords": {
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CACS302",
+    "course_full": "CACS302 DotNet Technology",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.735,
+      "S2": 0.885,
+      "S3": 0.957,
+      "S4": 0.83,
+      "S5": 0.767,
+      "S6": 0.505,
+      "S7": 0.722,
+      "S8": 0.691,
+      "S9": 0.757,
+      "S10": 0.637
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S8",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CACS303",
+    "course_full": "CACS303 Computer Networking",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.753,
+      "S2": 0.897,
+      "S3": 0.971,
+      "S4": 0.902,
+      "S5": 0.826,
+      "S6": 0.587,
+      "S7": 0.81,
+      "S8": 0.864,
+      "S9": 0.87,
+      "S10": 0.636
+    },
+    "evidence_keywords": {
+      "S6": [
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CAMG304",
+    "course_full": "CAMG304 Introduction to Management",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.72,
+      "S2": 0.854,
+      "S3": 0.841,
+      "S4": 0.809,
+      "S5": 0.847,
+      "S6": 0.707,
+      "S7": 0.807,
+      "S8": 0.714,
+      "S9": 0.842,
+      "S10": 0.712
+    },
+    "evidence_keywords": {
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CACS305",
+    "course_full": "CACS305 Computer Graphics and Animation",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.597,
+      "S2": 0.903,
+      "S3": 0.915,
+      "S4": 0.736,
+      "S5": 0.635,
+      "S6": 0.71,
+      "S7": 0.406,
+      "S8": 0.91,
+      "S9": 0.896,
+      "S10": 0.719
+    },
+    "evidence_keywords": {
+      "S2": [
+        "animation",
+        "graphics"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S5",
+      "S7"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S7"
+    ]
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CACS351",
+    "course_full": "CACS351 Mobile Programming",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.704,
+      "S2": 0.766,
+      "S3": 0.984,
+      "S4": 0.952,
+      "S5": 0.945,
+      "S6": 0.79,
+      "S7": 0.694,
+      "S8": 0.929,
+      "S9": 0.96,
+      "S10": 0.661
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S6": [
+        "programming",
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CACS352",
+    "course_full": "CACS352 Distributed System",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.753,
+      "S2": 0.925,
+      "S3": 0.99,
+      "S4": 0.967,
+      "S5": 0.916,
+      "S6": 0.735,
+      "S7": 0.623,
+      "S8": 0.675,
+      "S9": 0.826,
+      "S10": 0.761
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture"
+      ],
+      "S8": [
+        "communication"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S7",
+      "S8"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CAEC353",
+    "course_full": "CAEC353 Applied Economics",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.585,
+      "S2": 0.766,
+      "S3": 0.951,
+      "S4": 0.813,
+      "S5": 0.83,
+      "S6": 0.655,
+      "S7": 0.727,
+      "S8": 0.79,
+      "S9": 0.842,
+      "S10": 0.653
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CACS354",
+    "course_full": "CACS354 Advanced Java Programming",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.831,
+      "S2": 0.931,
+      "S3": 0.983,
+      "S4": 0.956,
+      "S5": 0.858,
+      "S6": 0.68,
+      "S7": 0.854,
+      "S8": 0.929,
+      "S9": 0.925,
+      "S10": 0.705
+    },
+    "evidence_keywords": {
+      "S6": [
+        "programming",
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CACS355",
+    "course_full": "CACS355 Network Programming",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.807,
+      "S2": 0.922,
+      "S3": 0.982,
+      "S4": 0.949,
+      "S5": 0.833,
+      "S6": 0.643,
+      "S7": 0.849,
+      "S8": 0.925,
+      "S9": 0.924,
+      "S10": 0.654
+    },
+    "evidence_keywords": {
+      "S6": [
+        "programming",
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CAPJ356",
+    "course_full": "CAPJ356 Project II",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.702,
+      "S2": 0.882,
+      "S3": 0.918,
+      "S4": 0.955,
+      "S5": 0.918,
+      "S6": 0.91,
+      "S7": 0.871,
+      "S8": 0.854,
+      "S9": 0.742,
+      "S10": 0.913
+    },
+    "evidence_keywords": {
+      "S3": [
+        "internship",
+        "assessment:internship"
+      ],
+      "S4": [
+        "internship",
+        "assessment:internship"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CACS401",
+    "course_full": "CACS401 Cyber Law and Professional Ethics",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.883,
+      "S2": 0.763,
+      "S3": 0.786,
+      "S4": 0.851,
+      "S5": 0.659,
+      "S6": 0.668,
+      "S7": 0.906,
+      "S8": 0.786,
+      "S9": 0.902,
+      "S10": 0.507
+    },
+    "evidence_keywords": {
+      "S4": [
+        "ethics",
+        "professional"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S5",
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CACS402",
+    "course_full": "CACS402 Cloud Computing",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.62,
+      "S2": 0.82,
+      "S3": 0.965,
+      "S4": 0.822,
+      "S5": 0.939,
+      "S6": 0.494,
+      "S7": 0.701,
+      "S8": 0.676,
+      "S9": 0.828,
+      "S10": 0.628
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S6",
+      "S8",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CAIN403",
+    "course_full": "CAIN403 Internship",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.583,
+      "S2": 0.553,
+      "S3": 0.939,
+      "S4": 0.991,
+      "S5": 0.993,
+      "S6": 0.961,
+      "S7": 0.97,
+      "S8": 0.966,
+      "S9": 0.943,
+      "S10": 0.973
+    },
+    "evidence_keywords": {
+      "S3": [
+        "internship",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S4": [
+        "internship",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "CAOR451",
+    "course_full": "CAOR451 Operations Research",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.772,
+      "S2": 0.927,
+      "S3": 0.998,
+      "S4": 0.936,
+      "S5": 0.961,
+      "S6": 0.794,
+      "S7": 0.883,
+      "S8": 0.871,
+      "S9": 0.96,
+      "S10": 0.814
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis"
+      ],
+      "S5": [
+        "research"
+      ],
+      "S6": [
+        "programming",
+        "network"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BCA",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "CAPJ452",
+    "course_full": "CAPJ452 Project III",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.793,
+      "S2": 0.903,
+      "S3": 0.933,
+      "S4": 0.966,
+      "S5": 0.935,
+      "S6": 0.931,
+      "S7": 0.906,
+      "S8": 0.869,
+      "S9": 0.784,
+      "S10": 0.934
+    },
+    "evidence_keywords": {
+      "S3": [
+        "internship",
+        "assessment:internship"
+      ],
+      "S4": [
+        "internship",
+        "assessment:internship"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "BIT101",
+    "course_full": "BIT101 Introduction to Information Technology",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.99,
+      "S2": 0.997,
+      "S3": 1.0,
+      "S4": 1.0,
+      "S5": 0.931,
+      "S6": 0.979,
+      "S7": 0.992,
+      "S8": 0.711,
+      "S9": 0.84,
+      "S10": 0.612
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "graphics",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "software",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S8": [
+        "user",
+        "interface",
+        "communication",
+        "e-governance",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "management",
+        "presentation",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "BIT102",
+    "course_full": "BIT102 C Programming",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.517,
+      "S2": 0.979,
+      "S3": 0.794,
+      "S4": 0.985,
+      "S5": 0.997,
+      "S6": 0.923,
+      "S7": 0.777,
+      "S8": 0.997,
+      "S9": 0.974,
+      "S10": 0.878
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "algorithm",
+        "problem solving",
+        "assessment:practical",
+        "assessment:external"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical",
+        "assessment:external"
+      ],
+      "S3": [
+        "iterative",
+        "assessment:practical",
+        "assessment:external"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:practical",
+        "assessment:external"
+      ],
+      "S10": [
+        "testing",
+        "verification",
+        "debugging",
+        "evaluation",
+        "assessment:practical",
+        "assessment:external"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "BIT103",
+    "course_full": "BIT103 Digital Logic",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.928,
+      "S2": 0.795,
+      "S3": 0.995,
+      "S4": 0.988,
+      "S5": 0.99,
+      "S6": 0.613,
+      "S7": 0.936,
+      "S8": 0.971,
+      "S9": 0.992,
+      "S10": 0.839
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "implementation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "MTH104",
+    "course_full": "MTH104 Basic Mathematics",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.671,
+      "S2": 0.876,
+      "S3": 0.88,
+      "S4": 0.698,
+      "S5": 0.862,
+      "S6": 0.883,
+      "S7": 0.628,
+      "S8": 0.575,
+      "S9": 0.648,
+      "S10": 0.855
+    },
+    "evidence_keywords": {
+      "S3": [
+        "change"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S4",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "SCO105",
+    "course_full": "SCO105 Sociology",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.829,
+      "S2": 0.85,
+      "S3": 0.823,
+      "S4": 0.808,
+      "S5": 0.752,
+      "S6": 0.808,
+      "S7": 0.845,
+      "S8": 0.948,
+      "S9": 0.802,
+      "S10": 0.736
+    },
+    "evidence_keywords": {
+      "S3": [
+        "change"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "S8",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "BIT151",
+    "course_full": "BIT151 Microprocessor and Computer Architecture",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.911,
+      "S2": 0.983,
+      "S3": 0.999,
+      "S4": 1.0,
+      "S5": 0.988,
+      "S6": 0.811,
+      "S7": 0.972,
+      "S8": 0.804,
+      "S9": 0.935,
+      "S10": 0.776
+    },
+    "evidence_keywords": {
+      "S1": [
+        "algorithm",
+        "architecture"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming"
+      ],
+      "S8": [
+        "interface",
+        "communication"
+      ],
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "BIT152",
+    "course_full": "BIT152 Discrete Structure",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.888,
+      "S2": 0.976,
+      "S3": 0.993,
+      "S4": 0.964,
+      "S5": 0.95,
+      "S6": 0.906,
+      "S7": 0.973,
+      "S8": 0.94,
+      "S9": 0.929,
+      "S10": 0.798
+    },
+    "evidence_keywords": {
+      "S1": [
+        "algorithm",
+        "assessment:presentation"
+      ],
+      "S5": [
+        "explore",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "testing",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "BIT153",
+    "course_full": "BIT153 Object Oriented Programming",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.903,
+      "S2": 0.979,
+      "S3": 0.997,
+      "S4": 0.997,
+      "S5": 0.807,
+      "S6": 0.79,
+      "S7": 0.912,
+      "S8": 0.937,
+      "S9": 0.933,
+      "S10": 0.69
+    },
+    "evidence_keywords": {
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming"
+      ],
+      "S8": [
+        "user"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "STA154",
+    "course_full": "STA154 Basic Statistics",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.906,
+      "S2": 0.961,
+      "S3": 0.895,
+      "S4": 0.958,
+      "S5": 0.854,
+      "S6": 0.765,
+      "S7": 0.958,
+      "S8": 0.837,
+      "S9": 0.633,
+      "S10": 0.633
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S5": [
+        "survey",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "software",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "team",
+        "group",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S10": [
+        "standard",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S9",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "ECO155",
+    "course_full": "ECO155 Economics",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.549,
+      "S2": 0.841,
+      "S3": 0.936,
+      "S4": 0.872,
+      "S5": 0.968,
+      "S6": 0.785,
+      "S7": 0.713,
+      "S8": 0.784,
+      "S9": 0.798,
+      "S10": 0.801
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis"
+      ],
+      "S3": [
+        "change"
+      ],
+      "S6": [
+        "tool"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "BIT201",
+    "course_full": "BIT201 Data Structures and Algorithms",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.806,
+      "S2": 0.952,
+      "S3": 0.95,
+      "S4": 0.993,
+      "S5": 0.968,
+      "S6": 0.945,
+      "S7": 0.991,
+      "S8": 0.944,
+      "S9": 0.978,
+      "S10": 0.825
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "algorithm",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S10": [
+        "evaluation",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "BIT202",
+    "course_full": "BIT202 Database Management System",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.875,
+      "S2": 0.843,
+      "S3": 0.998,
+      "S4": 1.0,
+      "S5": 0.994,
+      "S6": 0.985,
+      "S7": 0.847,
+      "S8": 0.854,
+      "S9": 0.984,
+      "S10": 0.83
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "design",
+        "architecture"
+      ],
+      "S2": [
+        "design",
+        "conceptual"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "database"
+      ],
+      "S8": [
+        "user",
+        "interface"
+      ],
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "BIT203",
+    "course_full": "BIT203 Numerical Methods",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.93,
+      "S2": 0.916,
+      "S3": 0.864,
+      "S4": 0.926,
+      "S5": 0.988,
+      "S6": 0.878,
+      "S7": 0.965,
+      "S8": 0.904,
+      "S9": 0.862,
+      "S10": 0.775
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "algorithm",
+        "assessment:presentation"
+      ],
+      "S3": [
+        "iterative",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "review",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "BIT204",
+    "course_full": "BIT204 Operating Systems",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.914,
+      "S2": 0.997,
+      "S3": 0.998,
+      "S4": 1.0,
+      "S5": 0.977,
+      "S6": 0.897,
+      "S7": 0.975,
+      "S8": 0.939,
+      "S9": 0.881,
+      "S10": 0.786
+    },
+    "evidence_keywords": {
+      "S1": [
+        "algorithm"
+      ],
+      "S6": [
+        "lab",
+        "programming",
+        "software",
+        "implementation"
+      ],
+      "S8": [
+        "user",
+        "communication"
+      ],
+      "S9": [
+        "management"
+      ],
+      "S10": [
+        "review"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "MGT205",
+    "course_full": "MGT205 Principles of Management",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.768,
+      "S2": 0.719,
+      "S3": 0.603,
+      "S4": 0.587,
+      "S5": 0.704,
+      "S6": 0.844,
+      "S7": 0.655,
+      "S8": 0.993,
+      "S9": 0.995,
+      "S10": 0.512
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical"
+      ],
+      "S3": [
+        "risk",
+        "assessment:practical"
+      ],
+      "S4": [
+        "reflection",
+        "motivation",
+        "assessment:practical"
+      ],
+      "S5": [
+        "research",
+        "emerging",
+        "assessment:practical"
+      ],
+      "S6": [
+        "practical",
+        "tool",
+        "assessment:practical"
+      ],
+      "S8": [
+        "communication",
+        "assessment:practical"
+      ],
+      "S9": [
+        "leadership",
+        "management",
+        "group",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S3",
+      "S4",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "BIT251",
+    "course_full": "BIT251 Web Technology I",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.901,
+      "S2": 0.848,
+      "S3": 0.983,
+      "S4": 0.978,
+      "S5": 0.947,
+      "S6": 0.943,
+      "S7": 0.923,
+      "S8": 0.914,
+      "S9": 0.986,
+      "S10": 0.858
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S2": [
+        "design",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S8": [
+        "user",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S10": [
+        "validation",
+        "assessment:internal",
+        "assessment:external"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "BIT252",
+    "course_full": "BIT252 Artificial Intelligence",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.51,
+      "S2": 0.887,
+      "S3": 0.968,
+      "S4": 0.989,
+      "S5": 0.997,
+      "S6": 0.802,
+      "S7": 0.782,
+      "S8": 0.951,
+      "S9": 0.992,
+      "S10": 0.656
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "algorithm",
+        "problem solving",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "design",
+        "conceptual",
+        "assessment:presentation"
+      ],
+      "S3": [
+        "iterative",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "network",
+        "implementation",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "evaluation",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "BIT253",
+    "course_full": "BIT253 Systems Analysis and Design",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.724,
+      "S2": 0.988,
+      "S3": 0.961,
+      "S4": 1.0,
+      "S5": 0.999,
+      "S6": 0.992,
+      "S7": 0.994,
+      "S8": 0.892,
+      "S9": 0.79,
+      "S10": 0.87
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "design",
+        "requirements",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S2": [
+        "design",
+        "conceptual",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S3": [
+        "agile",
+        "spiral",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S6": [
+        "lab",
+        "software",
+        "tool",
+        "case tool",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S7": [
+        "report",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S8": [
+        "user",
+        "usability",
+        "interface",
+        "communication",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S9": [
+        "management",
+        "project management",
+        "group",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S10": [
+        "testing",
+        "review",
+        "assessment:report",
+        "assessment:project work"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "BIT254",
+    "course_full": "BIT254 Network and Data Communications",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.663,
+      "S2": 0.993,
+      "S3": 1.0,
+      "S4": 1.0,
+      "S5": 0.999,
+      "S6": 0.781,
+      "S7": 0.977,
+      "S8": 0.989,
+      "S9": 0.981,
+      "S10": 0.635
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "algorithm",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "design",
+        "assessment:presentation"
+      ],
+      "S5": [
+        "research",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "software",
+        "tool",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S8": [
+        "communication",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "quality",
+        "standard",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "ORS255",
+    "course_full": "ORS255 Operations Research",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.764,
+      "S2": 0.925,
+      "S3": 0.994,
+      "S4": 0.825,
+      "S5": 0.837,
+      "S6": 0.884,
+      "S7": 0.797,
+      "S8": 0.835,
+      "S9": 0.852,
+      "S10": 0.81
+    },
+    "evidence_keywords": {
+      "S5": [
+        "research"
+      ],
+      "S6": [
+        "programming"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "BIT301",
+    "course_full": "BIT301 Web Technology II",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.891,
+      "S2": 0.993,
+      "S3": 0.997,
+      "S4": 0.998,
+      "S5": 0.79,
+      "S6": 0.701,
+      "S7": 0.958,
+      "S8": 0.996,
+      "S9": 0.965,
+      "S10": 0.563
+    },
+    "evidence_keywords": {
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "software",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "assessment:report"
+      ],
+      "S10": [
+        "debugging",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "BIT302",
+    "course_full": "BIT302 Software Engineering",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "ml_confidences": {
+      "S1": 0.583,
+      "S2": 0.994,
+      "S3": 0.92,
+      "S4": 1.0,
+      "S5": 1.0,
+      "S6": 0.815,
+      "S7": 0.881,
+      "S8": 0.939,
+      "S9": 0.992,
+      "S10": 0.936
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "design",
+        "requirements",
+        "architecture"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S3": [
+        "agile",
+        "change"
+      ],
+      "S4": [
+        "ethics",
+        "professional"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "software",
+        "tool"
+      ],
+      "S8": [
+        "user"
+      ],
+      "S9": [
+        "management",
+        "project management"
+      ],
+      "S10": [
+        "testing",
+        "quality",
+        "validation",
+        "review"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "BIT303",
+    "course_full": "BIT303 Information Security",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.875,
+      "S2": 0.957,
+      "S3": 0.968,
+      "S4": 1.0,
+      "S5": 1.0,
+      "S6": 0.771,
+      "S7": 0.902,
+      "S8": 0.989,
+      "S9": 0.941,
+      "S10": 0.451
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "requirements",
+        "algorithm"
+      ],
+      "S2": [
+        "design",
+        "graphics"
+      ],
+      "S3": [
+        "risk"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "software",
+        "network"
+      ],
+      "S8": [
+        "user"
+      ],
+      "S9": [
+        "management"
+      ],
+      "S10": [
+        "testing",
+        "standard",
+        "audit"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S6"
+    ]
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "BIT304",
+    "course_full": "BIT304 Computer Graphics",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.893,
+      "S2": 0.962,
+      "S3": 0.98,
+      "S4": 0.988,
+      "S5": 0.942,
+      "S6": 0.859,
+      "S7": 0.905,
+      "S8": 0.61,
+      "S9": 0.758,
+      "S10": 0.756
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "algorithm",
+        "architecture",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "animation",
+        "graphics",
+        "assessment:presentation"
+      ],
+      "S4": [
+        "reflection",
+        "professional",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "implementation",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S8": [
+        "interface",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S8"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "ENG305",
+    "course_full": "ENG305 Technical Writing",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "ml_confidences": {
+      "S1": 0.699,
+      "S2": 0.948,
+      "S3": 0.811,
+      "S4": 0.922,
+      "S5": 0.988,
+      "S6": 0.796,
+      "S7": 0.951,
+      "S8": 0.898,
+      "S9": 0.997,
+      "S10": 0.997
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S2": [
+        "design",
+        "graphics",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S4": [
+        "ethics",
+        "professional",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S6": [
+        "lab",
+        "practical",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "technical writing",
+        "specification",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S8": [
+        "usability",
+        "communication",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S9": [
+        "team",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S10": [
+        "quality",
+        "standard",
+        "assessment:presentation",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S7, S10",
+    "note": "Communication and documentation-oriented course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "BIT351",
+    "course_full": "BIT351 NET Centric Computing",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.924,
+      "S2": 0.947,
+      "S3": 0.988,
+      "S4": 0.999,
+      "S5": 0.987,
+      "S6": 0.937,
+      "S7": 0.96,
+      "S8": 0.955,
+      "S9": 0.988,
+      "S10": 0.866
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:practical"
+      ],
+      "S8": [
+        "interface",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "assessment:practical"
+      ],
+      "S10": [
+        "validation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "BIT352",
+    "course_full": "BIT352 Database Administration",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.767,
+      "S2": 0.997,
+      "S3": 0.932,
+      "S4": 0.999,
+      "S5": 0.997,
+      "S6": 0.766,
+      "S7": 0.895,
+      "S8": 0.979,
+      "S9": 0.727,
+      "S10": 0.738
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture"
+      ],
+      "S3": [
+        "change"
+      ],
+      "S6": [
+        "lab",
+        "tool",
+        "database",
+        "network"
+      ],
+      "S8": [
+        "user"
+      ],
+      "S9": [
+        "management"
+      ],
+      "S10": [
+        "standard",
+        "audit"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "BIT353",
+    "course_full": "BIT353 Management Information System",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.601,
+      "S2": 0.898,
+      "S3": 0.877,
+      "S4": 0.942,
+      "S5": 0.997,
+      "S6": 0.932,
+      "S7": 0.98,
+      "S8": 0.821,
+      "S9": 0.932,
+      "S10": 0.623
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S3": [
+        "risk"
+      ],
+      "S4": [
+        "professional"
+      ],
+      "S5": [
+        "research",
+        "emerging"
+      ],
+      "S6": [
+        "lab",
+        "software",
+        "tool",
+        "database"
+      ],
+      "S9": [
+        "management",
+        "group",
+        "collaboration"
+      ],
+      "S10": [
+        "quality"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "RSM354",
+    "course_full": "RSM354 Research Methodology",
+    "source_document": "BIT_BCA_BSc_CSIT_Syllabus_TU.docx",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 2,
+      "S6": 0,
+      "S7": 2,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.931,
+      "S2": 0.886,
+      "S3": 0.998,
+      "S4": 0.839,
+      "S5": 0.989,
+      "S6": 0.981,
+      "S7": 0.948,
+      "S8": 0.754,
+      "S9": 0.876,
+      "S10": 0.559
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "assessment:report"
+      ],
+      "S2": [
+        "design",
+        "assessment:report"
+      ],
+      "S5": [
+        "research",
+        "literature",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "assessment:report"
+      ],
+      "S10": [
+        "review",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 2,
+      "S6": 0,
+      "S7": 2,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S5, S7",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "BIT401",
+    "course_full": "BIT401 Advanced Java Programming",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.943,
+      "S2": 0.992,
+      "S3": 1.0,
+      "S4": 1.0,
+      "S5": 0.985,
+      "S6": 0.943,
+      "S7": 0.986,
+      "S8": 0.946,
+      "S9": 0.987,
+      "S10": 0.819
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture",
+        "assessment:internal"
+      ],
+      "S2": [
+        "design",
+        "assessment:internal"
+      ],
+      "S5": [
+        "explore",
+        "assessment:internal"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "tool",
+        "assessment:internal"
+      ],
+      "S8": [
+        "user",
+        "interface",
+        "assessment:internal"
+      ],
+      "S9": [
+        "group",
+        "assessment:internal"
+      ],
+      "S10": [
+        "review",
+        "assessment:internal"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "BIT402",
+    "course_full": "BIT402 Software Project Management",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.649,
+      "S2": 0.941,
+      "S3": 1.0,
+      "S4": 0.914,
+      "S5": 0.93,
+      "S6": 0.849,
+      "S7": 0.719,
+      "S8": 0.616,
+      "S9": 0.997,
+      "S10": 0.429
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "assessment:report"
+      ],
+      "S2": [
+        "prototype",
+        "assessment:report"
+      ],
+      "S3": [
+        "agile",
+        "scrum",
+        "iterative",
+        "spiral",
+        "assessment:report"
+      ],
+      "S4": [
+        "motivation",
+        "professional",
+        "assessment:report"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "software",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "assessment:report"
+      ],
+      "S8": [
+        "communication",
+        "assessment:report"
+      ],
+      "S9": [
+        "team",
+        "leadership",
+        "management",
+        "project management",
+        "assessment:report"
+      ],
+      "S10": [
+        "quality",
+        "evaluation",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S8",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": [
+      "S8"
+    ]
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "BIT403",
+    "course_full": "BIT403 E-commerce",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.806,
+      "S2": 0.983,
+      "S3": 0.997,
+      "S4": 0.999,
+      "S5": 0.944,
+      "S6": 0.86,
+      "S7": 0.773,
+      "S8": 0.567,
+      "S9": 0.707,
+      "S10": 0.852
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture"
+      ],
+      "S3": [
+        "change"
+      ],
+      "S6": [
+        "lab",
+        "software",
+        "tool",
+        "database"
+      ],
+      "S8": [
+        "audience"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S8"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "BIT404",
+    "course_full": "BIT404 Project Work",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.939,
+      "S2": 0.946,
+      "S3": 1.0,
+      "S4": 0.999,
+      "S5": 0.992,
+      "S6": 0.999,
+      "S7": 1.0,
+      "S8": 0.997,
+      "S9": 1.0,
+      "S10": 0.998
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "algorithm",
+        "evaluate",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "design",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "practical",
+        "software",
+        "tool",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "report",
+        "viva",
+        "presentation",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "team",
+        "teamwork",
+        "coordination",
+        "group",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "testing",
+        "standard",
+        "evaluation",
+        "assessment:viva",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "BIT451",
+    "course_full": "BIT451 Network and System Administration",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.986,
+      "S2": 0.998,
+      "S3": 0.999,
+      "S4": 1.0,
+      "S5": 0.719,
+      "S6": 0.801,
+      "S7": 0.997,
+      "S8": 0.709,
+      "S9": 0.566,
+      "S10": 0.83
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis"
+      ],
+      "S4": [
+        "professional"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "network"
+      ],
+      "S8": [
+        "user",
+        "interface",
+        "communication",
+        "e-governance"
+      ],
+      "S9": [
+        "management",
+        "group"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S9"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S8",
+      "S9"
+    ]
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "BIT452",
+    "course_full": "BIT452 E-Governance",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.846,
+      "S2": 0.987,
+      "S3": 0.984,
+      "S4": 0.997,
+      "S5": 0.966,
+      "S6": 0.964,
+      "S7": 0.99,
+      "S8": 0.968,
+      "S9": 0.982,
+      "S10": 0.75
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "architecture",
+        "assessment:internship"
+      ],
+      "S3": [
+        "internship",
+        "assessment:internship"
+      ],
+      "S4": [
+        "growth",
+        "internship",
+        "assessment:internship"
+      ],
+      "S5": [
+        "research",
+        "assessment:internship"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "software",
+        "network",
+        "assessment:internship"
+      ],
+      "S8": [
+        "e-governance",
+        "citizen",
+        "assessment:internship"
+      ],
+      "S9": [
+        "management",
+        "assessment:internship"
+      ],
+      "S10": [
+        "standard",
+        "assessment:internship"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "BIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "BIT453",
+    "course_full": "BIT453 Internship",
+    "source_document": "BIT Completed Syllabus 1-8.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.695,
+      "S2": 0.503,
+      "S3": 1.0,
+      "S4": 0.999,
+      "S5": 1.0,
+      "S6": 1.0,
+      "S7": 1.0,
+      "S8": 0.997,
+      "S9": 1.0,
+      "S10": 0.998
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "design",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S3": [
+        "internship",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S4": [
+        "professional",
+        "internship",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "practical",
+        "software",
+        "database",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "report",
+        "viva",
+        "presentation",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S8": [
+        "communication",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "coordination",
+        "group",
+        "presentation",
+        "supervisor",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "quality",
+        "standard",
+        "evaluation",
+        "assessment:viva",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": [
+      "S2"
+    ]
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CSC114",
+    "course_full": "CSC114 Introduction to Information Technology",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.996,
+      "S2": 0.99,
+      "S3": 1.0,
+      "S4": 1.0,
+      "S5": 0.99,
+      "S6": 0.994,
+      "S7": 0.964,
+      "S8": 0.86,
+      "S9": 0.976,
+      "S10": 0.636
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S2": [
+        "multimedia",
+        "graphics",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S8": [
+        "user",
+        "interface",
+        "communication",
+        "e-governance",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CSC115",
+    "course_full": "CSC115 C Programming",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.661,
+      "S2": 0.987,
+      "S3": 0.995,
+      "S4": 1.0,
+      "S5": 0.98,
+      "S6": 0.926,
+      "S7": 0.923,
+      "S8": 0.999,
+      "S9": 0.931,
+      "S10": 0.506
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "algorithm",
+        "problem solving",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "prototype",
+        "graphics",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "documentation",
+        "specification",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S8": [
+        "user",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S10": [
+        "testing",
+        "debugging",
+        "standard",
+        "evaluation",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "CSC116",
+    "course_full": "CSC116 Digital Logic",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.937,
+      "S2": 0.865,
+      "S3": 0.998,
+      "S4": 0.998,
+      "S5": 0.993,
+      "S6": 0.508,
+      "S7": 0.939,
+      "S8": 0.988,
+      "S9": 0.997,
+      "S10": 0.91
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "tool",
+        "network"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "MTH117",
+    "course_full": "MTH117 Mathematics I",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.791,
+      "S2": 0.952,
+      "S3": 0.801,
+      "S4": 0.834,
+      "S5": 0.955,
+      "S6": 0.909,
+      "S7": 0.723,
+      "S8": 0.854,
+      "S9": 0.681,
+      "S10": 0.8
+    },
+    "evidence_keywords": {
+      "S3": [
+        "change"
+      ],
+      "S10": [
+        "review"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S9"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester I",
+    "course_code": "PHY118",
+    "course_full": "PHY118 Physics",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.684,
+      "S2": 0.957,
+      "S3": 0.812,
+      "S4": 0.945,
+      "S5": 0.925,
+      "S6": 0.739,
+      "S7": 0.891,
+      "S8": 0.865,
+      "S9": 0.495,
+      "S10": 0.638
+    },
+    "evidence_keywords": {
+      "S4": [
+        "growth"
+      ],
+      "S6": [
+        "lab",
+        "laboratory"
+      ],
+      "S9": [
+        "group"
+      ],
+      "S10": [
+        "verification"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S9",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CSC165",
+    "course_full": "CSC165 Discrete Structure",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.887,
+      "S2": 0.976,
+      "S3": 0.993,
+      "S4": 0.965,
+      "S5": 0.955,
+      "S6": 0.902,
+      "S7": 0.975,
+      "S8": 0.945,
+      "S9": 0.933,
+      "S10": 0.801
+    },
+    "evidence_keywords": {
+      "S1": [
+        "algorithm",
+        "assessment:presentation"
+      ],
+      "S5": [
+        "explore",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "network",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "testing",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CSC166",
+    "course_full": "CSC166 Object Oriented Programming",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.883,
+      "S2": 0.994,
+      "S3": 0.996,
+      "S4": 0.998,
+      "S5": 0.95,
+      "S6": 0.862,
+      "S7": 0.906,
+      "S8": 0.979,
+      "S9": 0.889,
+      "S10": 0.77
+    },
+    "evidence_keywords": {
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming"
+      ],
+      "S8": [
+        "user"
+      ],
+      "S10": [
+        "testing"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "CSC167",
+    "course_full": "CSC167 Microprocessor",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.81,
+      "S2": 0.993,
+      "S3": 0.997,
+      "S4": 0.999,
+      "S5": 0.989,
+      "S6": 0.817,
+      "S7": 0.885,
+      "S8": 0.98,
+      "S9": 0.923,
+      "S10": 0.672
+    },
+    "evidence_keywords": {
+      "S1": [
+        "architecture"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming"
+      ],
+      "S8": [
+        "interface"
+      ],
+      "S10": [
+        "debugging"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "MTH168",
+    "course_full": "MTH168 Mathematics II",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.841,
+      "S2": 0.908,
+      "S3": 0.925,
+      "S4": 0.81,
+      "S5": 0.904,
+      "S6": 0.953,
+      "S7": 0.9,
+      "S8": 0.796,
+      "S9": 0.519,
+      "S10": 0.854
+    },
+    "evidence_keywords": {
+      "S3": [
+        "change"
+      ],
+      "S5": [
+        "independent"
+      ],
+      "S6": [
+        "programming"
+      ],
+      "S9": [
+        "group"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S9"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester II",
+    "course_code": "STA169",
+    "course_full": "STA169 Statistics I",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.867,
+      "S2": 0.965,
+      "S3": 0.957,
+      "S4": 0.973,
+      "S5": 0.98,
+      "S6": 0.784,
+      "S7": 0.988,
+      "S8": 0.914,
+      "S9": 0.913,
+      "S10": 0.791
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "assessment:practical"
+      ],
+      "S5": [
+        "survey",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "software",
+        "assessment:practical"
+      ],
+      "S9": [
+        "team",
+        "group",
+        "assessment:practical"
+      ],
+      "S10": [
+        "standard",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CSC211",
+    "course_full": "CSC211 Data Structure and Algorithms",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.727,
+      "S2": 0.615,
+      "S3": 0.77,
+      "S4": 0.719,
+      "S5": 0.715,
+      "S6": 0.843,
+      "S7": 0.588,
+      "S8": 0.783,
+      "S9": 0.917,
+      "S10": 0.626
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "algorithm",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S2": [
+        "design",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S4": [
+        "professional",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "implementation",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:internal"
+      ],
+      "S10": [
+        "evaluation",
+        "assessment:presentation",
+        "assessment:internal"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S2",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CSC212",
+    "course_full": "CSC212 Numerical Method",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.867,
+      "S2": 0.962,
+      "S3": 0.975,
+      "S4": 0.993,
+      "S5": 0.998,
+      "S6": 0.735,
+      "S7": 0.737,
+      "S8": 0.978,
+      "S9": 0.947,
+      "S10": 0.815
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "algorithm",
+        "architecture"
+      ],
+      "S3": [
+        "iterative"
+      ],
+      "S6": [
+        "lab",
+        "laboratory"
+      ],
+      "S10": [
+        "testing",
+        "review"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CSC213",
+    "course_full": "CSC213 Computer Architecture",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.758,
+      "S2": 0.523,
+      "S3": 0.953,
+      "S4": 0.809,
+      "S5": 0.719,
+      "S6": 0.727,
+      "S7": 0.686,
+      "S8": 0.5,
+      "S9": 0.979,
+      "S10": 0.768
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "algorithm",
+        "architecture",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ],
+      "S2": [
+        "design",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ],
+      "S6": [
+        "lab",
+        "implementation",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ],
+      "S8": [
+        "interface",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:demonstration"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S2",
+      "S7",
+      "S8"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S2",
+      "S8"
+    ]
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "CSC214",
+    "course_full": "CSC214 Computer Graphics",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.697,
+      "S2": 0.747,
+      "S3": 0.995,
+      "S4": 0.981,
+      "S5": 0.967,
+      "S6": 0.626,
+      "S7": 0.975,
+      "S8": 0.74,
+      "S9": 0.925,
+      "S10": 0.69
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "algorithm",
+        "architecture",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S2": [
+        "graphics",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S4": [
+        "reflection",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S5": [
+        "independent",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "software",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S8": [
+        "interface",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S10": [
+        "standard",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester III",
+    "course_code": "STA215",
+    "course_full": "STA215 Statistics II",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.768,
+      "S2": 0.918,
+      "S3": 0.994,
+      "S4": 0.989,
+      "S5": 0.994,
+      "S6": 0.664,
+      "S7": 0.958,
+      "S8": 0.973,
+      "S9": 0.994,
+      "S10": 0.831
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "design",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical"
+      ],
+      "S5": [
+        "independent",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "software",
+        "assessment:practical"
+      ],
+      "S9": [
+        "group",
+        "assessment:practical"
+      ],
+      "S10": [
+        "testing",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CSC262",
+    "course_full": "CSC262 Theory of Computation",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.616,
+      "S2": 0.63,
+      "S3": 0.945,
+      "S4": 0.842,
+      "S5": 0.848,
+      "S6": 0.612,
+      "S7": 0.746,
+      "S8": 0.812,
+      "S9": 0.783,
+      "S10": 0.719
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S2",
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CSC263",
+    "course_full": "CSC263 Computer Networks",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.806,
+      "S2": 0.987,
+      "S3": 0.993,
+      "S4": 0.998,
+      "S5": 0.95,
+      "S6": 0.913,
+      "S7": 0.968,
+      "S8": 0.987,
+      "S9": 0.942,
+      "S10": 0.84
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "algorithm",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S2": [
+        "multimedia",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "network",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "viva",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S8": [
+        "interface",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S9": [
+        "management",
+        "assessment:viva",
+        "assessment:report"
+      ],
+      "S10": [
+        "testing",
+        "standard",
+        "assessment:viva",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CSC264",
+    "course_full": "CSC264 Operating Systems",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.916,
+      "S2": 0.987,
+      "S3": 0.999,
+      "S4": 1.0,
+      "S5": 0.987,
+      "S6": 0.733,
+      "S7": 0.979,
+      "S8": 0.882,
+      "S9": 0.968,
+      "S10": 0.697
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analyze",
+        "algorithm"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "software"
+      ],
+      "S8": [
+        "user",
+        "communication"
+      ],
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CSC265",
+    "course_full": "CSC265 Database Management System",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.846,
+      "S2": 0.915,
+      "S3": 0.996,
+      "S4": 1.0,
+      "S5": 0.998,
+      "S6": 0.989,
+      "S7": 0.826,
+      "S8": 0.943,
+      "S9": 0.966,
+      "S10": 0.836
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "design",
+        "architecture"
+      ],
+      "S2": [
+        "design",
+        "conceptual"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "database"
+      ],
+      "S8": [
+        "user",
+        "interface"
+      ],
+      "S9": [
+        "management"
+      ],
+      "S10": [
+        "validation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester IV",
+    "course_code": "CSC266",
+    "course_full": "CSC266 Artificial Intelligence",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.588,
+      "S2": 0.737,
+      "S3": 0.947,
+      "S4": 0.835,
+      "S5": 0.842,
+      "S6": 0.467,
+      "S7": 0.741,
+      "S8": 0.79,
+      "S9": 0.79,
+      "S10": 0.717
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CSC325",
+    "course_full": "CSC325 Design and Analysis of Algorithms",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.75,
+      "S2": 0.855,
+      "S3": 0.995,
+      "S4": 0.996,
+      "S5": 0.999,
+      "S6": 0.536,
+      "S7": 0.768,
+      "S8": 0.983,
+      "S9": 0.989,
+      "S10": 0.811
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "analyze",
+        "design",
+        "algorithm",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical"
+      ],
+      "S3": [
+        "iterative",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:practical"
+      ],
+      "S7": [
+        "deadline",
+        "assessment:practical"
+      ],
+      "S10": [
+        "testing",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CSC326",
+    "course_full": "CSC326 System Analysis and Design",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.688,
+      "S2": 0.968,
+      "S3": 0.901,
+      "S4": 1.0,
+      "S5": 0.998,
+      "S6": 0.971,
+      "S7": 0.995,
+      "S8": 0.78,
+      "S9": 0.971,
+      "S10": 0.921
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "design",
+        "requirements",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "conceptual",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S3": [
+        "agile",
+        "spiral",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S7": [
+        "report",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S8": [
+        "user",
+        "usability",
+        "interface",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "project management",
+        "group",
+        "assessment:report",
+        "assessment:practical"
+      ],
+      "S10": [
+        "testing",
+        "review",
+        "assessment:report",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CSC327",
+    "course_full": "CSC327 Cryptography",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.444,
+      "S2": 0.865,
+      "S3": 0.683,
+      "S4": 0.991,
+      "S5": 1.0,
+      "S6": 0.507,
+      "S7": 0.669,
+      "S8": 0.93,
+      "S9": 0.918,
+      "S10": 0.65
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "design",
+        "algorithm"
+      ],
+      "S2": [
+        "design"
+      ],
+      "S3": [
+        "change"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "network"
+      ],
+      "S9": [
+        "management",
+        "group"
+      ],
+      "S10": [
+        "testing",
+        "standard"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S3",
+      "S6",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S1"
+    ]
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CSC328",
+    "course_full": "CSC328 Simulation and Modeling",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.837,
+      "S2": 0.97,
+      "S3": 0.803,
+      "S4": 0.993,
+      "S5": 0.999,
+      "S6": 0.836,
+      "S7": 0.982,
+      "S8": 0.985,
+      "S9": 0.977,
+      "S10": 0.747
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "modeling",
+        "design",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "tool",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S10": [
+        "testing",
+        "verification",
+        "validation",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester V",
+    "course_code": "CSC329",
+    "course_full": "CSC329 Web Technology",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.919,
+      "S2": 0.848,
+      "S3": 0.972,
+      "S4": 0.954,
+      "S5": 0.799,
+      "S6": 0.886,
+      "S7": 0.867,
+      "S8": 0.875,
+      "S9": 0.994,
+      "S10": 0.863
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S2": [
+        "design",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "database",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S8": [
+        "user",
+        "assessment:internal",
+        "assessment:external"
+      ],
+      "S10": [
+        "validation",
+        "assessment:internal",
+        "assessment:external"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CSC375",
+    "course_full": "CSC375 Software Engineering",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "ml_confidences": {
+      "S1": 0.939,
+      "S2": 0.988,
+      "S3": 0.995,
+      "S4": 0.989,
+      "S5": 1.0,
+      "S6": 0.483,
+      "S7": 0.973,
+      "S8": 0.708,
+      "S9": 0.997,
+      "S10": 0.986
+    },
+    "evidence_keywords": {
+      "S1": [
+        "modeling",
+        "design",
+        "requirements",
+        "architecture",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S2": [
+        "design",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S3": [
+        "agile",
+        "change",
+        "risk",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S4": [
+        "ethics",
+        "professional",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "programming",
+        "software",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S7": [
+        "report",
+        "specification",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S8": [
+        "user",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S9": [
+        "management",
+        "project management",
+        "group",
+        "assessment:report",
+        "assessment:project work"
+      ],
+      "S10": [
+        "testing",
+        "quality",
+        "verification",
+        "validation",
+        "assessment:report",
+        "assessment:project work"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CSC376",
+    "course_full": "CSC376 Compiler Design and Construction",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.723,
+      "S2": 0.774,
+      "S3": 0.998,
+      "S4": 0.999,
+      "S5": 0.977,
+      "S6": 0.707,
+      "S7": 0.992,
+      "S8": 0.738,
+      "S9": 0.992,
+      "S10": 0.775
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "analyze",
+        "design",
+        "algorithm",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S7": [
+        "specification",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S8": [
+        "e-governance",
+        "assessment:presentation",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "presentation",
+        "assessment:presentation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CSC377",
+    "course_full": "CSC377 E-Governance",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "ml_confidences": {
+      "S1": 0.822,
+      "S2": 0.997,
+      "S3": 1.0,
+      "S4": 1.0,
+      "S5": 0.996,
+      "S6": 0.867,
+      "S7": 0.988,
+      "S8": 0.751,
+      "S9": 0.826,
+      "S10": 0.762
+    },
+    "evidence_keywords": {
+      "S1": [
+        "analysis",
+        "architecture"
+      ],
+      "S4": [
+        "growth"
+      ],
+      "S5": [
+        "research"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "software",
+        "network"
+      ],
+      "S8": [
+        "e-governance",
+        "citizen"
+      ],
+      "S9": [
+        "management"
+      ],
+      "S10": [
+        "standard"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CSC378",
+    "course_full": "CSC378 NET Centric Computing",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.891,
+      "S2": 0.97,
+      "S3": 0.996,
+      "S4": 0.999,
+      "S5": 0.977,
+      "S6": 0.918,
+      "S7": 0.971,
+      "S8": 0.968,
+      "S9": 0.97,
+      "S10": 0.816
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "architecture",
+        "assessment:practical"
+      ],
+      "S2": [
+        "design",
+        "assessment:practical"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "programming",
+        "assessment:practical"
+      ],
+      "S7": [
+        "technical writing",
+        "assessment:practical"
+      ],
+      "S8": [
+        "interface",
+        "assessment:practical"
+      ],
+      "S9": [
+        "management",
+        "assessment:practical"
+      ],
+      "S10": [
+        "validation",
+        "assessment:practical"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VI",
+    "course_code": "CSC379",
+    "course_full": "CSC379 Technical Writing",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "ml_confidences": {
+      "S1": 0.725,
+      "S2": 0.901,
+      "S3": 0.975,
+      "S4": 0.883,
+      "S5": 0.975,
+      "S6": 0.832,
+      "S7": 0.927,
+      "S8": 0.932,
+      "S9": 0.916,
+      "S10": 0.928
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S2": [
+        "design",
+        "graphics",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S4": [
+        "ethics",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S5": [
+        "research",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S6": [
+        "lab",
+        "practical",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S7": [
+        "report",
+        "technical writing",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S8": [
+        "audience",
+        "communication",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S9": [
+        "group",
+        "presentation",
+        "assessment:presentation",
+        "assessment:report"
+      ],
+      "S10": [
+        "quality",
+        "assessment:presentation",
+        "assessment:report"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S7, S10",
+    "note": "Communication and documentation-oriented course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CSC419",
+    "course_full": "CSC419 Advanced Java Programming",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.708,
+      "S2": 0.871,
+      "S3": 0.971,
+      "S4": 0.911,
+      "S5": 0.884,
+      "S6": 0.606,
+      "S7": 0.848,
+      "S8": 0.871,
+      "S9": 0.896,
+      "S10": 0.672
+    },
+    "evidence_keywords": {
+      "S6": [
+        "programming"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CSC420",
+    "course_full": "CSC420 Data Warehousing and Data Mining",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.566,
+      "S2": 0.825,
+      "S3": 0.951,
+      "S4": 0.804,
+      "S5": 0.842,
+      "S6": 0.434,
+      "S7": 0.711,
+      "S8": 0.709,
+      "S9": 0.77,
+      "S10": 0.53
+    },
+    "evidence_keywords": {},
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1",
+      "S6",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "MGT421",
+    "course_full": "MGT421 Principles of Management",
+    "source_document": "Curriculum Metadata + Handbook",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.78,
+      "S2": 0.805,
+      "S3": 0.664,
+      "S4": 0.621,
+      "S5": 0.645,
+      "S6": 0.666,
+      "S7": 0.655,
+      "S8": 0.772,
+      "S9": 0.885,
+      "S10": 0.636
+    },
+    "evidence_keywords": {
+      "S4": [
+        "professional"
+      ],
+      "S9": [
+        "management"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VII",
+    "course_code": "CSC422",
+    "course_full": "CSC422 Project Work",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.598,
+      "S2": 0.843,
+      "S3": 0.799,
+      "S4": 0.71,
+      "S5": 0.748,
+      "S6": 0.762,
+      "S7": 0.746,
+      "S8": 0.739,
+      "S9": 0.892,
+      "S10": 0.779
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:project work"
+      ],
+      "S2": [
+        "design",
+        "assessment:project work"
+      ],
+      "S6": [
+        "software",
+        "database",
+        "network",
+        "assessment:project work"
+      ],
+      "S9": [
+        "management",
+        "project management",
+        "assessment:project work"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S1"
+    ],
+    "verified_scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "CSC475",
+    "course_full": "CSC475 Advanced Database",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "ml_confidences": {
+      "S1": 0.789,
+      "S2": 0.702,
+      "S3": 0.895,
+      "S4": 0.583,
+      "S5": 0.939,
+      "S6": 0.512,
+      "S7": 0.681,
+      "S8": 0.671,
+      "S9": 0.828,
+      "S10": 0.601
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "evaluate",
+        "architecture",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S2": [
+        "design",
+        "conceptual",
+        "multimedia",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S3": [
+        "internship",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S4": [
+        "professional",
+        "internship",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S5": [
+        "explore",
+        "emerging",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S6": [
+        "lab",
+        "laboratory",
+        "practical",
+        "database",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S9": [
+        "management",
+        "assessment:practical",
+        "assessment:internship"
+      ],
+      "S10": [
+        "standard",
+        "assessment:practical",
+        "assessment:internship"
+      ]
+    },
+    "needs_human_review": true,
+    "low_confidence_skills": [
+      "S4",
+      "S6",
+      "S7",
+      "S8",
+      "S10"
+    ],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course.",
+    "human_adjusted_skills": [
+      "S2"
+    ]
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "university": "Tribhuvan University",
+    "semester": "Semester VIII",
+    "course_code": "CSC476",
+    "course_full": "CSC476 Internship",
+    "source_document": "BScIT Complete syllabus.pdf",
+    "ml_predicted_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "ml_confidences": {
+      "S1": 0.712,
+      "S2": 0.71,
+      "S3": 1.0,
+      "S4": 0.995,
+      "S5": 1.0,
+      "S6": 0.997,
+      "S7": 1.0,
+      "S8": 0.988,
+      "S9": 0.98,
+      "S10": 0.992
+    },
+    "evidence_keywords": {
+      "S1": [
+        "design",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S2": [
+        "design",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S3": [
+        "internship",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S4": [
+        "professional",
+        "internship",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S6": [
+        "lab",
+        "practical",
+        "software",
+        "database",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S7": [
+        "report",
+        "viva",
+        "presentation",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S8": [
+        "communication",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S9": [
+        "group",
+        "presentation",
+        "supervisor",
+        "assessment:viva",
+        "assessment:presentation"
+      ],
+      "S10": [
+        "quality",
+        "standard",
+        "evaluation",
+        "assessment:viva",
+        "assessment:presentation"
+      ]
+    },
+    "needs_human_review": false,
+    "low_confidence_skills": [],
+    "verified_scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure.",
+    "human_adjusted_skills": []
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "total_courses": 109,
+  "total_course_skill_pairs": 1090,
+  "cv_folds": 5,
+  "overall_cv_accuracy": 0.8394,
+  "overall_cv_weighted_f1": 0.8384,
+  "model_type": "Hybrid TF-IDF (1-2 ngrams) + Domain Rubric Indicators + Calibrated LogisticRegression",
+  "per_skill": {
+    "S1": {
+      "skill_name": "Analytical thinking",
+      "cv_accuracy": 0.6789,
+      "cv_weighted_f1": 0.6832,
+      "class_distribution": {
+        "0": 6,
+        "1": 66,
+        "2": 37
+      }
+    },
+    "S2": {
+      "skill_name": "Creative thinking",
+      "cv_accuracy": 0.8716,
+      "cv_weighted_f1": 0.8716,
+      "class_distribution": {
+        "0": 99,
+        "1": 10
+      }
+    },
+    "S3": {
+      "skill_name": "Resilience, flexibility and agility",
+      "cv_accuracy": 0.9633,
+      "cv_weighted_f1": 0.9618,
+      "class_distribution": {
+        "0": 97,
+        "1": 12
+      }
+    },
+    "S4": {
+      "skill_name": "Motivation and self-awareness",
+      "cv_accuracy": 0.9358,
+      "cv_weighted_f1": 0.9344,
+      "class_distribution": {
+        "0": 98,
+        "1": 11
+      }
+    },
+    "S5": {
+      "skill_name": "Curiosity and lifelong learning",
+      "cv_accuracy": 0.9083,
+      "cv_weighted_f1": 0.9049,
+      "class_distribution": {
+        "0": 92,
+        "1": 16,
+        "2": 1
+      }
+    },
+    "S6": {
+      "skill_name": "Technological literacy",
+      "cv_accuracy": 0.7706,
+      "cv_weighted_f1": 0.7702,
+      "class_distribution": {
+        "0": 39,
+        "1": 7,
+        "2": 55,
+        "3": 8
+      }
+    },
+    "S7": {
+      "skill_name": "Dependability and attention to detail",
+      "cv_accuracy": 0.8532,
+      "cv_weighted_f1": 0.842,
+      "class_distribution": {
+        "0": 5,
+        "1": 90,
+        "2": 4,
+        "3": 10
+      }
+    },
+    "S8": {
+      "skill_name": "Empathy and active listening",
+      "cv_accuracy": 0.8073,
+      "cv_weighted_f1": 0.8071,
+      "class_distribution": {
+        "0": 83,
+        "1": 24,
+        "2": 2
+      }
+    },
+    "S9": {
+      "skill_name": "Leadership and social influence",
+      "cv_accuracy": 0.8716,
+      "cv_weighted_f1": 0.8728,
+      "class_distribution": {
+        "0": 82,
+        "1": 14,
+        "2": 13
+      }
+    },
+    "S10": {
+      "skill_name": "Quality control",
+      "cv_accuracy": 0.7339,
+      "cv_weighted_f1": 0.7322,
+      "class_distribution": {
+        "0": 39,
+        "1": 57,
+        "2": 5,
+        "3": 8
+      }
+    }
+  }
+}

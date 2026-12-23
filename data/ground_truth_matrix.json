@@ -1,0 +1,2073 @@
+[
+  {
+    "program": "BCA",
+    "semester": "Semester I",
+    "course": "CACS101 Computer Fundamentals and Applications",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester I",
+    "course": "CACO102 Society and Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 1,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "S8",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester I",
+    "course": "CAEN103 English I",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Communication and documentation-oriented course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester I",
+    "course": "CAMT104 Mathematics I",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester I",
+    "course": "CACS105 Digital Logic",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester II",
+    "course": "CACS151 C Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester II",
+    "course": "CAAC152 Financial Accounting",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester II",
+    "course": "CAEN153 English II",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Communication and documentation-oriented course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester II",
+    "course": "CAMT154 Mathematics II",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester II",
+    "course": "CACS155 Microprocessor and Computer Architecture",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester III",
+    "course": "CACS201 Data Structures and Algorithms",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester III",
+    "course": "CAST202 Probability and Statistics",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester III",
+    "course": "CACS203 System Analysis and Design",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester III",
+    "course": "CACS204 OOP in Java",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester III",
+    "course": "CACS205 Web Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CACS251 Operating System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CACS252 Numerical Methods",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CACS253 Software Engineering",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CACS254 Scripting Language",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CACS255 Database Management System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester IV",
+    "course": "CAPJ256 Project I",
+    "scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester V",
+    "course": "CACS301 MIS and E-Business",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester V",
+    "course": "CACS302 DotNet Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester V",
+    "course": "CACS303 Computer Networking",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester V",
+    "course": "CAMG304 Introduction to Management",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester V",
+    "course": "CACS305 Computer Graphics and Animation",
+    "scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CACS351 Mobile Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CACS352 Distributed System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CAEC353 Applied Economics",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CACS354 Advanced Java Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CACS355 Network Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VI",
+    "course": "CAPJ356 Project II",
+    "scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VII",
+    "course": "CACS401 Cyber Law and Professional Ethics",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 2,
+      "S8": 1,
+      "S9": 1,
+      "S10": 1
+    },
+    "dominant_pattern": "S7",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VII",
+    "course": "CACS402 Cloud Computing",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VII",
+    "course": "CAIN403 Internship",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VIII",
+    "course": "CAOR451 Operations Research",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BCA",
+    "semester": "Semester VIII",
+    "course": "CAPJ452 Project III",
+    "scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester I",
+    "course": "BIT101 Introduction to Information Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester I",
+    "course": "BIT102 C Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester I",
+    "course": "BIT103 Digital Logic",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester I",
+    "course": "MTH104 Basic Mathematics",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester I",
+    "course": "SCO105 Sociology",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 2,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "S8",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester II",
+    "course": "BIT151 Microprocessor and Computer Architecture",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester II",
+    "course": "BIT152 Discrete Structure",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester II",
+    "course": "BIT153 Object Oriented Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester II",
+    "course": "STA154 Basic Statistics",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester II",
+    "course": "ECO155 Economics",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester III",
+    "course": "BIT201 Data Structures and Algorithms",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester III",
+    "course": "BIT202 Database Management System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester III",
+    "course": "BIT203 Numerical Methods",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester III",
+    "course": "BIT204 Operating Systems",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester III",
+    "course": "MGT205 Principles of Management",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester IV",
+    "course": "BIT251 Web Technology I",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester IV",
+    "course": "BIT252 Artificial Intelligence",
+    "scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester IV",
+    "course": "BIT253 Systems Analysis and Design",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester IV",
+    "course": "BIT254 Network and Data Communications",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester IV",
+    "course": "ORS255 Operations Research",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester V",
+    "course": "BIT301 Web Technology II",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester V",
+    "course": "BIT302 Software Engineering",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester V",
+    "course": "BIT303 Information Security",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester V",
+    "course": "BIT304 Computer Graphics",
+    "scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester V",
+    "course": "ENG305 Technical Writing",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S7, S10",
+    "note": "Communication and documentation-oriented course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VI",
+    "course": "BIT351 NET Centric Computing",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VI",
+    "course": "BIT352 Database Administration",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VI",
+    "course": "BIT353 Management Information System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VI",
+    "course": "RSM354 Research Methodology",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 1,
+      "S5": 2,
+      "S6": 0,
+      "S7": 2,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S5, S7",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VII",
+    "course": "BIT401 Advanced Java Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VII",
+    "course": "BIT402 Software Project Management",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VII",
+    "course": "BIT403 E-commerce",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VII",
+    "course": "BIT404 Project Work",
+    "scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VIII",
+    "course": "BIT451 Network and System Administration",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VIII",
+    "course": "BIT452 E-Governance",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "BIT",
+    "semester": "Semester VIII",
+    "course": "BIT453 Internship",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester I",
+    "course": "CSC114 Introduction to Information Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester I",
+    "course": "CSC115 C Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester I",
+    "course": "CSC116 Digital Logic",
+    "scores": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 0,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester I",
+    "course": "MTH117 Mathematics I",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester I",
+    "course": "PHY118 Physics",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester II",
+    "course": "CSC165 Discrete Structure",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester II",
+    "course": "CSC166 Object Oriented Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester II",
+    "course": "CSC167 Microprocessor",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester II",
+    "course": "MTH168 Mathematics II",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester II",
+    "course": "STA169 Statistics I",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester III",
+    "course": "CSC211 Data Structure and Algorithms",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester III",
+    "course": "CSC212 Numerical Method",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester III",
+    "course": "CSC213 Computer Architecture",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester III",
+    "course": "CSC214 Computer Graphics",
+    "scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester III",
+    "course": "STA215 Statistics II",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester IV",
+    "course": "CSC262 Theory of Computation",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester IV",
+    "course": "CSC263 Computer Networks",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester IV",
+    "course": "CSC264 Operating Systems",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester IV",
+    "course": "CSC265 Database Management System",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester IV",
+    "course": "CSC266 Artificial Intelligence",
+    "scores": {
+      "S1": 1,
+      "S2": 1,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester V",
+    "course": "CSC325 Design and Analysis of Algorithms",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 0
+    },
+    "dominant_pattern": "S1",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester V",
+    "course": "CSC326 System Analysis and Design",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 1,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester V",
+    "course": "CSC327 Cryptography",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester V",
+    "course": "CSC328 Simulation and Modeling",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester V",
+    "course": "CSC329 Web Technology",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VI",
+    "course": "CSC375 Software Engineering",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S6, S10",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VI",
+    "course": "CSC376 Compiler Design and Construction",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VI",
+    "course": "CSC377 E-Governance",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 1,
+      "S7": 1,
+      "S8": 1,
+      "S9": 1,
+      "S10": 0
+    },
+    "dominant_pattern": "Mainly implicit or absent",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VI",
+    "course": "CSC378 NET Centric Computing",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VI",
+    "course": "CSC379 Technical Writing",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 1,
+      "S6": 0,
+      "S7": 3,
+      "S8": 1,
+      "S9": 1,
+      "S10": 2
+    },
+    "dominant_pattern": "S1, S7, S10",
+    "note": "Communication and documentation-oriented course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VII",
+    "course": "CSC419 Advanced Java Programming",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VII",
+    "course": "CSC420 Data Warehousing and Data Mining",
+    "scores": {
+      "S1": 2,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S1, S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VII",
+    "course": "MGT421 Principles of Management",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "S7": 1,
+      "S8": 1,
+      "S9": 2,
+      "S10": 1
+    },
+    "dominant_pattern": "S9",
+    "note": "Contextual/professional course with soft-skill relevance."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VII",
+    "course": "CSC422 Project Work",
+    "scores": {
+      "S1": 2,
+      "S2": 1,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S1, S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VIII",
+    "course": "CSC475 Advanced Database",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 2,
+      "S7": 1,
+      "S8": 0,
+      "S9": 0,
+      "S10": 1
+    },
+    "dominant_pattern": "S6",
+    "note": "Primarily technical or foundational course."
+  },
+  {
+    "program": "B.Sc. CSIT",
+    "semester": "Semester VIII",
+    "course": "CSC476 Internship",
+    "scores": {
+      "S1": 1,
+      "S2": 0,
+      "S3": 1,
+      "S4": 1,
+      "S5": 1,
+      "S6": 3,
+      "S7": 3,
+      "S8": 1,
+      "S9": 2,
+      "S10": 3
+    },
+    "dominant_pattern": "S6, S7, S9, S10",
+    "note": "Strong assessed evidence expected in project/internship structure."
+  }
+]
