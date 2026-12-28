@@ -1,7 +1,7 @@
 # WEF-2023 IT Curriculum Alignment - ML & Human-in-the-Loop Prototype
 
 **Author:** Sandesh Poudel  
-**Program:** M.Sc. in E-Governance, Faculty of Science, Health and Technology, Nepal Open University (NOU)  
+**Program:** Masters in E-Governance, Faculty of Science, Health and Technology, Nepal Open University (NOU)  
 **Thesis:** *Evaluating the Alignment of Nepalese Undergraduate IT Curricula with Global IT Industry Soft Skills Standards*
 
 ---
